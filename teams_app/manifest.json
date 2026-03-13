@@ -1,0 +1,62 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "6c223050-3a0e-4ace-a3ab-504e5ed67be0",
+  "packageName": "com.company.jirabot",
+  "developer": {
+  "name": "JIRA PMO Bot Development Team",
+  "websiteUrl": "https://microsoft.com",
+  "privacyUrl": "https://microsoft.com/privacy",
+  "termsOfUseUrl": "https://microsoft.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "JIRA PMO Bot",
+    "full": "JIRA Project Management Bot"
+  },
+  "description": {
+    "short": "Convert Teams chats to JIRA tickets",
+    "full": "AI-powered bot that analyzes Teams conversations and automatically creates structured JIRA tickets with stories, sub-tasks, and test cases."
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "6c223050-3a0e-4ace-a3ab-504e5ed67be0",
+      "scopes": [
+        "personal",
+        "team",
+        "groupchat"
+      ],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": [
+            "personal",
+            "team",
+            "groupchat"
+          ],
+          "commands": [
+            {
+              "title": "help",
+              "description": "Show help and available commands"
+            },
+            {
+              "title": "create ticket",
+              "description": "Create a JIRA ticket from this conversation"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": []
+}
